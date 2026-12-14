@@ -1,6 +1,12 @@
 # 凌云班级组件 LingYun Class Widgets
 
-## 官网: www.yamikani.cn
+> [!IMPORTANT]
+> **本项目（1.0）已停止维护，现已全面升级至全新的 [凌云班级组件 2 / 2.1 (LingYun-Class-Widgets-2)](https://github.com/Yamikani-Flipped/LingYun-Class-Widgets-2)！**
+>
+> 新版本重构了桌面界面，新增 **AI 课表快速填充、全屏课堂白板、Office/WPS PPT 放映助手、课堂分贝仪、班级积分宠物、Windows + Android 大屏双通道协同** 等功能。
+> - 🌐 **官方网站**：[https://www.yamikani.cn](https://www.yamikani.cn)
+> - 📥 **最新版下载**：[https://www.yamikani.cn/download](https://www.yamikani.cn/download)
+> - 📖 **使用文档**：[https://docs.yamikani.cn](https://docs.yamikani.cn)
 
 <div align="center">
   
