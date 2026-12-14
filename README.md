@@ -70,7 +70,7 @@
 
 - [凌云bilibili](https://space.bilibili.com/627622081)
 
-- [临时官网(还在建设,目前仅供查看)](https://lingyun-6e2.pages.dev/)
+- [官网](https://www.yamikani.cn/)
 
 - [加入用户QQ交流群](https://qm.qq.com/q/KN7UVWFr6C) 或者 使用QQ群号 `917509031`
 
